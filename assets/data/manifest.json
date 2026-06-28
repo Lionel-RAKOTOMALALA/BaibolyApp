@@ -1,0 +1,632 @@
+{
+ "meta": {
+  "title": "TANAKH + BRIT HADASHAH (Malagasy, Sacred Name edition)",
+  "language": "mg",
+  "books": 75,
+  "chapters": 1283,
+  "verses": 34001,
+  "headings": 1806,
+  "notes": 231,
+  "sections": {
+   "tanakh": 39,
+   "deuterocanonical": 9,
+   "brit_hadashah": 27
+  },
+  "name_tokens": {
+   "⟦YHWH⟧": {
+    "meaning": "Nom du Pere (YHWH)",
+    "image": "yhwh.png"
+   },
+   "⟦MASHIAH⟧": {
+    "meaning": "Nom du Messie",
+    "image": "mashiah.png"
+   }
+  },
+  "token_counts": {
+   "YHWH": 7964,
+   "MASHIAH": 1552
+  }
+ },
+ "books": [
+  {
+   "order": 1,
+   "name": "BARAASHIT",
+   "translation": "Genesisy",
+   "section": "tanakh",
+   "file": "books/01_baraashit.json",
+   "chapters": 50
+  },
+  {
+   "order": 2,
+   "name": "SHAMÔT",
+   "translation": "EKSODOSY",
+   "section": "tanakh",
+   "file": "books/02_shamot.json",
+   "chapters": 40
+  },
+  {
+   "order": 3,
+   "name": "OAIKARA",
+   "translation": "LEVITIKOSY",
+   "section": "tanakh",
+   "file": "books/03_oaikara.json",
+   "chapters": 27
+  },
+  {
+   "order": 4,
+   "name": "BAMADABAR",
+   "translation": "NOMERY",
+   "section": "tanakh",
+   "file": "books/04_bamadabar.json",
+   "chapters": 36
+  },
+  {
+   "order": 5,
+   "name": "DABARIM",
+   "translation": "DEOTORONOMIA",
+   "section": "tanakh",
+   "file": "books/05_dabarim.json",
+   "chapters": 34
+  },
+  {
+   "order": 6,
+   "name": "YAOHSHÀ",
+   "translation": "JOSOA",
+   "section": "tanakh",
+   "file": "books/06_yaohsha.json",
+   "chapters": 24
+  },
+  {
+   "order": 7,
+   "name": "SHAPATIM",
+   "translation": "MPITSARA",
+   "section": "tanakh",
+   "file": "books/07_shapatim.json",
+   "chapters": 21
+  },
+  {
+   "order": 8,
+   "name": "ROT",
+   "translation": "ROTA",
+   "section": "tanakh",
+   "file": "books/08_rot.json",
+   "chapters": 4
+  },
+  {
+   "order": 9,
+   "name": "1 SHAMOOL",
+   "translation": "SAMOELA VOALOHANY",
+   "section": "tanakh",
+   "file": "books/09_1_shamool.json",
+   "chapters": 31
+  },
+  {
+   "order": 10,
+   "name": "2 SHAMOOL",
+   "translation": "SAMOELA FAHAROA",
+   "section": "tanakh",
+   "file": "books/10_2_shamool.json",
+   "chapters": 24
+  },
+  {
+   "order": 11,
+   "name": "1 MALAKIM",
+   "translation": "MPANJAKA VOALOHANY",
+   "section": "tanakh",
+   "file": "books/11_1_malakim.json",
+   "chapters": 22
+  },
+  {
+   "order": 12,
+   "name": "2 MALAKIM",
+   "translation": "MPANJAKA FAHAROA",
+   "section": "tanakh",
+   "file": "books/12_2_malakim.json",
+   "chapters": 25
+  },
+  {
+   "order": 13,
+   "name": "1 DABARAY HA IAMIM",
+   "translation": "TANTARA VOALOHANY",
+   "section": "tanakh",
+   "file": "books/13_1_dabaray_ha_iamim.json",
+   "chapters": 29
+  },
+  {
+   "order": 14,
+   "name": "2 DABARAY HA IAMIM",
+   "translation": "TANTARA FAHAROA",
+   "section": "tanakh",
+   "file": "books/14_2_dabaray_ha_iamim.json",
+   "chapters": 36
+  },
+  {
+   "order": 15,
+   "name": "ÀZARA",
+   "translation": "EZRA",
+   "section": "tanakh",
+   "file": "books/15_azara.json",
+   "chapters": 10
+  },
+  {
+   "order": 16,
+   "name": "NAKHAMYAOH",
+   "translation": "NEHEMIA",
+   "section": "tanakh",
+   "file": "books/16_nakhamyaoh.json",
+   "chapters": 13
+  },
+  {
+   "order": 17,
+   "name": "HADASAH",
+   "translation": "ESTERA",
+   "section": "tanakh",
+   "file": "books/17_hadasah.json",
+   "chapters": 10
+  },
+  {
+   "order": 18,
+   "name": "AIÔB",
+   "translation": "JOBA",
+   "section": "tanakh",
+   "file": "books/18_aiob.json",
+   "chapters": 42
+  },
+  {
+   "order": 19,
+   "name": "TAHALIM",
+   "translation": null,
+   "section": "tanakh",
+   "file": "books/19_tahalim.json",
+   "chapters": 150
+  },
+  {
+   "order": 20,
+   "name": "MASHALAY",
+   "translation": "OHABOLANA",
+   "section": "tanakh",
+   "file": "books/20_mashalay.json",
+   "chapters": 31
+  },
+  {
+   "order": 21,
+   "name": "KAHALAT",
+   "translation": "MPITORITENY",
+   "section": "tanakh",
+   "file": "books/21_kahalat.json",
+   "chapters": 12
+  },
+  {
+   "order": 22,
+   "name": "SHIR HA SHIRIM",
+   "translation": "TONONKIRAN’I SOLOMONA",
+   "section": "tanakh",
+   "file": "books/22_shir_ha_shirim.json",
+   "chapters": 8
+  },
+  {
+   "order": 23,
+   "name": "IASHÀYAOH",
+   "translation": "ISAIA",
+   "section": "tanakh",
+   "file": "books/23_iashayaoh.json",
+   "chapters": 66
+  },
+  {
+   "order": 24,
+   "name": "IARAMYAOH",
+   "translation": "JEREMIA",
+   "section": "tanakh",
+   "file": "books/24_iaramyaoh.json",
+   "chapters": 52
+  },
+  {
+   "order": 25,
+   "name": "AIKAH",
+   "translation": "FITOMANIANA",
+   "section": "tanakh",
+   "file": "books/25_aikah.json",
+   "chapters": 5
+  },
+  {
+   "order": 26,
+   "name": "IKHAZAKOL",
+   "translation": "EZEKIELA",
+   "section": "tanakh",
+   "file": "books/26_ikhazakol.json",
+   "chapters": 48
+  },
+  {
+   "order": 27,
+   "name": "DANIOL",
+   "translation": "DANIELA",
+   "section": "tanakh",
+   "file": "books/27_daniol.json",
+   "chapters": 12
+  },
+  {
+   "order": 28,
+   "name": "HÔSHAÀ",
+   "translation": "HOSEA",
+   "section": "tanakh",
+   "file": "books/28_hoshaa.json",
+   "chapters": 14
+  },
+  {
+   "order": 29,
+   "name": "YAOHOL",
+   "translation": "JOELA",
+   "section": "tanakh",
+   "file": "books/29_yaohol.json",
+   "chapters": 4
+  },
+  {
+   "order": 30,
+   "name": "ÀMOS",
+   "translation": "AMOSA",
+   "section": "tanakh",
+   "file": "books/30_amos.json",
+   "chapters": 9
+  },
+  {
+   "order": 31,
+   "name": "ÀBADYAOH",
+   "translation": "OBADIA",
+   "section": "tanakh",
+   "file": "books/31_abadyaoh.json",
+   "chapters": 1
+  },
+  {
+   "order": 32,
+   "name": "YAOHNAH",
+   "translation": "JONA",
+   "section": "tanakh",
+   "file": "books/32_yaohnah.json",
+   "chapters": 4
+  },
+  {
+   "order": 33,
+   "name": "MIKAH",
+   "translation": "MIKA",
+   "section": "tanakh",
+   "file": "books/33_mikah.json",
+   "chapters": 7
+  },
+  {
+   "order": 34,
+   "name": "NAKHOM",
+   "translation": "NAHOMA",
+   "section": "tanakh",
+   "file": "books/34_nakhom.json",
+   "chapters": 3
+  },
+  {
+   "order": 35,
+   "name": "KHABAKOK",
+   "translation": "HABAKOKA",
+   "section": "tanakh",
+   "file": "books/35_khabakok.json",
+   "chapters": 3
+  },
+  {
+   "order": 36,
+   "name": "TSAPANYAOH",
+   "translation": "ZEFANIA",
+   "section": "tanakh",
+   "file": "books/36_tsapanyaoh.json",
+   "chapters": 3
+  },
+  {
+   "order": 37,
+   "name": "KHAGAY",
+   "translation": "HAGAY",
+   "section": "tanakh",
+   "file": "books/37_khagay.json",
+   "chapters": 2
+  },
+  {
+   "order": 38,
+   "name": "ZAKARYAOH",
+   "translation": "ZAKARIA",
+   "section": "tanakh",
+   "file": "books/38_zakaryaoh.json",
+   "chapters": 14
+  },
+  {
+   "order": 39,
+   "name": "MALAAKY",
+   "translation": "MALAKIA",
+   "section": "tanakh",
+   "file": "books/39_malaaky.json",
+   "chapters": 3
+  },
+  {
+   "order": 40,
+   "name": "HADASAH (tovana)",
+   "translation": "ESTERA",
+   "section": "deuterocanonical",
+   "file": "books/40_hadasah_tovana.json",
+   "chapters": 5
+  },
+  {
+   "order": 41,
+   "name": "YAOHDIT",
+   "translation": "JODITA",
+   "section": "deuterocanonical",
+   "file": "books/41_yaohdit.json",
+   "chapters": 16
+  },
+  {
+   "order": 42,
+   "name": "TÔBYAOH",
+   "translation": "TÔBIA",
+   "section": "deuterocanonical",
+   "file": "books/42_tobyaoh.json",
+   "chapters": 14
+  },
+  {
+   "order": 43,
+   "name": "1 MAKABYAOH",
+   "translation": null,
+   "section": "deuterocanonical",
+   "file": "books/43_1_makabyaoh.json",
+   "chapters": 16
+  },
+  {
+   "order": 44,
+   "name": "2 MAKABYAOH",
+   "translation": null,
+   "section": "deuterocanonical",
+   "file": "books/44_2_makabyaoh.json",
+   "chapters": 15
+  },
+  {
+   "order": 45,
+   "name": "KHAKAMAH",
+   "translation": "FAHENDRENA",
+   "section": "deuterocanonical",
+   "file": "books/45_khakamah.json",
+   "chapters": 19
+  },
+  {
+   "order": 46,
+   "name": "BAROK",
+   "translation": "BARÒKA",
+   "section": "deuterocanonical",
+   "file": "books/46_barok.json",
+   "chapters": 5
+  },
+  {
+   "order": 47,
+   "name": "TARATASIN’I IARAMYAOH",
+   "translation": null,
+   "section": "deuterocanonical",
+   "file": "books/47_taratasini_iaramyaoh.json",
+   "chapters": 1
+  },
+  {
+   "order": 48,
+   "name": "DANIOL (tovana)",
+   "translation": "DANIELA",
+   "section": "deuterocanonical",
+   "file": "books/48_daniol_tovana.json",
+   "chapters": 3
+  },
+  {
+   "order": 49,
+   "name": "MATATYAOH",
+   "translation": "MATIO",
+   "section": "brit_hadashah",
+   "file": "books/49_matatyaoh.json",
+   "chapters": 28
+  },
+  {
+   "order": 50,
+   "name": "MARKA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/50_marka.json",
+   "chapters": 16
+  },
+  {
+   "order": 51,
+   "name": "LOKAS",
+   "translation": "LIOKA",
+   "section": "brit_hadashah",
+   "file": "books/51_lokas.json",
+   "chapters": 24
+  },
+  {
+   "order": 52,
+   "name": "YAOHKHANAN",
+   "translation": "JAONA",
+   "section": "brit_hadashah",
+   "file": "books/52_yaohkhanan.json",
+   "chapters": 21
+  },
+  {
+   "order": 53,
+   "name": "Asan’ny SHALARIM",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/53_asanny_shalarim.json",
+   "chapters": 28
+  },
+  {
+   "order": 54,
+   "name": "ROMANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/54_romanina.json",
+   "chapters": 16
+  },
+  {
+   "order": 55,
+   "name": "1 KORINTIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/55_1_korintianina.json",
+   "chapters": 16
+  },
+  {
+   "order": 56,
+   "name": "2 KORINTIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/56_2_korintianina.json",
+   "chapters": 13
+  },
+  {
+   "order": 57,
+   "name": "GALATIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/57_galatianina.json",
+   "chapters": 6
+  },
+  {
+   "order": 58,
+   "name": "EFESIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/58_efesianina.json",
+   "chapters": 6
+  },
+  {
+   "order": 59,
+   "name": "FILIPIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/59_filipianina.json",
+   "chapters": 4
+  },
+  {
+   "order": 60,
+   "name": "KOLOSIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/60_kolosianina.json",
+   "chapters": 4
+  },
+  {
+   "order": 61,
+   "name": "1 TESALONIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/61_1_tesalonianina.json",
+   "chapters": 5
+  },
+  {
+   "order": 62,
+   "name": "2 TESALONIANINA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/62_2_tesalonianina.json",
+   "chapters": 3
+  },
+  {
+   "order": 63,
+   "name": "1 TIMOTY",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/63_1_timoty.json",
+   "chapters": 6
+  },
+  {
+   "order": 64,
+   "name": "2 TIMOTY",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/64_2_timoty.json",
+   "chapters": 4
+  },
+  {
+   "order": 65,
+   "name": "TITOSY",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/65_titosy.json",
+   "chapters": 3
+  },
+  {
+   "order": 66,
+   "name": "PILIMÔN",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/66_pilimon.json",
+   "chapters": 1
+  },
+  {
+   "order": 67,
+   "name": "ÀBARAIM",
+   "translation": "HEBREO",
+   "section": "brit_hadashah",
+   "file": "books/67_abaraim.json",
+   "chapters": 13
+  },
+  {
+   "order": 68,
+   "name": "YAOHÀKAB",
+   "translation": "JAKOBA",
+   "section": "brit_hadashah",
+   "file": "books/68_yaohakab.json",
+   "chapters": 5
+  },
+  {
+   "order": 69,
+   "name": "1 KAIPA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/69_1_kaipa.json",
+   "chapters": 5
+  },
+  {
+   "order": 70,
+   "name": "2 KAIPA",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/70_2_kaipa.json",
+   "chapters": 3
+  },
+  {
+   "order": 71,
+   "name": "1 YAOHKHANAN",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/71_1_yaohkhanan.json",
+   "chapters": 5
+  },
+  {
+   "order": 72,
+   "name": "2 YAOHKHANAN",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/72_2_yaohkhanan.json",
+   "chapters": 1
+  },
+  {
+   "order": 73,
+   "name": "3 YAOHKHANAN",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/73_3_yaohkhanan.json",
+   "chapters": 1
+  },
+  {
+   "order": 74,
+   "name": "YAOHDAH",
+   "translation": "JODA",
+   "section": "brit_hadashah",
+   "file": "books/74_yaohdah.json",
+   "chapters": 1
+  },
+  {
+   "order": 75,
+   "name": "HATAGALOT",
+   "translation": null,
+   "section": "brit_hadashah",
+   "file": "books/75_hatagalot.json",
+   "chapters": 22
+  }
+ ]
+}

@@ -1,25 +1,27 @@
 {
   "expo": {
-    "name": "BaibolyApp",
+    "name": "BAIBOLY MANÀNA FINOANA",
     "slug": "BaibolyApp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "icon": "./assets/logoApp-round.png",
+    "splash": {
+      "image": "./assets/logoApp.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B49A8"
+    },
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+        "foregroundImage": "./assets/logoApp-round.png",
+        "backgroundColor": "#FFFFFF"
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-sqlite"
+    ]
   }
 }
